@@ -237,44 +237,12 @@ STAT tnezd1 1990:1 2019:4
 STAT tbrad1 1999:2 2019:4
 STAT tsafd1 2000:1 2019:4
 
-Statistics on Series TBRAD1
-Quarterly Data From 1999:02 To 2019:04
-Observations                    83
-Sample Mean               0.000814      Variance                   0.000287
-Standard Error            0.016948      SE of Sample Mean          0.001860
-t-Statistic (Mean=0)      0.437509      Signif Level (Mean=0)      0.662893
-Skewness                  0.279726      Signif Level (Sk=0)        0.306986
-Kurtosis (excess)         2.040017      Signif Level (Ku=0)        0.000278
-Jarque-Bera              15.474853      Signif Level (JB=0)        0.000436
-
-
-Statistics on Series TSAFD1
-Quarterly Data From 2000:01 To 2019:04
-Observations                    80
-Sample Mean               0.005132      Variance                   0.000086
-Standard Error            0.009288      SE of Sample Mean          0.001038
-t-Statistic (Mean=0)      4.942124      Signif Level (Mean=0)      0.000004
-Skewness                 -0.411678      Signif Level (Sk=0)        0.140207
-Kurtosis (excess)         0.487650      Signif Level (Ku=0)        0.394343
-Jarque-Bera               3.052393      Signif Level (JB=0)        0.217361
-
-
-
-
 $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
 GRAPH(STYLE=LINE) 2
 # COPINEZD
 # EPNEZD
 GRAPH(STYLE=LINE) 1
 # inord 2001:1 2019:4
-
-
-
-
-
-
-
-
 
 * DUMMY CREATION
 SET DU1 1980:01 2018:02 = T>=1988:03.AND.T<=2018:02
